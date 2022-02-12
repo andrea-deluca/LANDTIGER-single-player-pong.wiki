@@ -7,7 +7,7 @@
 Single-player version of the game called "Pong", implemented by using the LandTiger Emulator available on Keil uVision, that reproduce the behaviour of the classic table tennis-themed arcade game, originally released in 1972 by Atari.
 
 ## Table of Contents
-1. [Description of requests](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#description-of-requests)
+1. [Description of requests](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki#description-of-requests)
    - [Notes](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#notes)
 2. [Development report](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#development-report)
    - [Documentation](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#documentation)
