@@ -8,12 +8,12 @@ Single-player version of the game called "Pong", implemented by using the LandTi
 
 ## Table of Contents
 1. [Description of requests](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki#description-of-requests)
-   - [Notes](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#notes)
-2. [Development report](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#development-report)
-   - [Documentation](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#documentation)
-     - [Main](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#main)
-     - [Libraries](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#libraries)
-3. [Reference](https://github.com/andrea-deluca/LANDTIGER-single-player-pong#reference)
+   - [Notes](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki#notes)
+2. [Development report](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki#development-report)
+   - [Documentation](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki#documentation)
+     - [Main](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki#main)
+     - [Libraries](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki#libraries)
+3. [Reference](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki#reference)
 
 ## Description of requests
 For this project, start by implementing a single-player version of the game where the player must not let the ball fall below the paddle. The paddle can only move horizontally, and the player operates it through the _potentiometer_ available in the LandTiger board.
@@ -46,14 +46,14 @@ Looking at the `sample.c` file, we find the main function, i.e. the starting poi
 #### Libraries
 The complete documentation of each library is found within the library itself. Here the linked list of the available documentation:
 
-1. [GLCD - Graphical Liquid Crystal Display](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/GLCD)
-2. [GUI - Graphical User Interface](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/GUI)
-3. [RIT - Repetitive Interrupt Timer](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/RIT)
-4. [ADC - Analog-to-Digital Converter](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/adc)
-5. [Ball](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/ball)
-6. [Button EXINT - Button External Interrupt](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/button_EXINT)
-7. [Paddle](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/paddle)
-8. [Timer](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/timer)
+1. [GLCD - Graphical Liquid Crystal Display](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/GLCD-Library)
+2. [GUI - Graphical User Interface](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/GUI-Library)
+3. [RIT - Repetitive Interrupt Timer](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/RIT-Library)
+4. [ADC - Analog-to-Digital Converter](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/ADC-Library)
+5. [Ball](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Ball-Library)
+6. [Button EXINT - Button External Interrupt](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Button-EXINT-Library)
+7. [Paddle](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Paddle-Library)
+8. [Timer](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Timer-Library)
 
 ## Reference
 This project has been developed by Andrea Deluca for the course of "Architetture dei sistemi di elaborazione", attended during the academic year 2021/22 at Politecnico di Torino, Master's Degree in Computer Engineering.
