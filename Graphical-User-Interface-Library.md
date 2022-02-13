@@ -52,7 +52,7 @@ It initializes the GUI, setting `GAME_STATUS` variable to `0`.
 void home_GUI(void)
 ```
 ##### Description
-It shows home screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/GUI#build_GUI-) function. It shows some information and how to start playing.
+It shows home screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Graphical-User-Interface-Library#build_GUI-) function. It shows some information and how to start playing.
 
 </br>
 
@@ -61,7 +61,7 @@ It shows home screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LAN
 void game_GUI(void)
 ```
 ##### Description
-It shows game screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/GUI#build_GUI-) function. It draws borders (red walls) and it shows record score value and current score value.
+It shows game screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Graphical-User-Interface-Library#build_GUI-) function. It draws borders (red walls) and it shows record score value and current score value.
 
 </br>
 
@@ -70,7 +70,7 @@ It shows game screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LAN
 void pause_GUI(void)
 ```
 ##### Description
-It shows pause screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/GUI#build_GUI-) function. It shows record score value, current score value and how to restart or reset the game.
+It shows pause screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Graphical-User-Interface-Library#build_GUI-) function. It shows record score value, current score value and how to restart or reset the game.
 
 </br>
 
@@ -79,7 +79,7 @@ It shows pause screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LA
 void game_over_GUI(void)
 ```
 ##### Description
-It shows game over screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/tree/main/GUI#build_GUI-) function. It shows record score value, score achieved and how to reset the game.
+It shows game over screen. Used in [`build_GUI`](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Graphical-User-Interface-Library#build_GUI-) function. It shows record score value, score achieved and how to reset the game.
 
 </br>
 
