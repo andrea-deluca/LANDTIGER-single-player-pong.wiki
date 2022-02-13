@@ -2,8 +2,8 @@
 This library has been created by AVRman, how is reported whitin the files, and it provides functions to manage LCD hardware component. All files have not been modified, but here you can find a brief description for implemented functionalities.
 
 ## Table of Contents
-1. [AsciiLib and HzLib](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/GLCD-Library#AsciiLib-and-HzLib)
-2. [GLCD](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/GLCD-Library#GLCD)
+1. [AsciiLib and HzLib](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Graphical-Liquid-Crystal-Display-Library#AsciiLib-and-HzLib)
+2. [GLCD](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Graphical-Liquid-Crystal-Display-Library#GLCD)
    - [Constants](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Graphical-Liquid-Crystal-Display-Library#constants)
    - [Functions](https://github.com/andrea-deluca/LANDTIGER-single-player-pong/wiki/Graphical-Liquid-Crystal-Display-Library#functions)
 
